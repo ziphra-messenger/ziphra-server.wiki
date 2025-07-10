@@ -39,13 +39,9 @@ Find him on GitHub: [[@jorgearieldev](https://github.com/jorgearieldev)](https:/
 
 ### 📚 Wiki Index
 
-* [[Installation](https://chatgpt.com/c/Installation)](./Installation)
-* [[Basic Usage](https://chatgpt.com/c/Basic-Usage)](./Basic-Usage)
+
 * [[Security & Encryption](https://chatgpt.com/c/Security-and-Encryption)](./Security-and-Encryption)
-* [[FAQ](https://chatgpt.com/c/FAQ)](./FAQ)
-* [[How to Contribute](https://chatgpt.com/c/Contribute)](./Contribute)
-* [[Development Roadmap](https://chatgpt.com/c/Roadmap)](./Roadmap)
-* [[License](https://chatgpt.com/c/License)](./License)
+
 
 ---
 

@@ -40,7 +40,7 @@ Find him on GitHub: [[@jorgearieldev](https://github.com/jorgearieldev)](https:/
 ### 📚 Wiki Index
 
 
-* [[Security & Encryption](https://chatgpt.com/c/Security-and-Encryption)](./Security-and-Encryption)
+* [[Security & Encryption](Security-and-Encryption)](./Security-and-Encryption)
 
 
 ---
